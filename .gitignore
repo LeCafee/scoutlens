@@ -34,18 +34,7 @@ env/
 .streamlit/secrets.toml
 
 
-# -------------------------
-# Data
-# -------------------------
 
-# Raw datasets
-data/raw/
-
-# Large processed datasets
-data/processed/
-
-*.csv
-*.parquet
 
 
 # -------------------------
