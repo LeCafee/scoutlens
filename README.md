@@ -1,7 +1,6 @@
 # ⚽ ScoutLens v1: Football Playstyle Clustering 
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B.svg)](app/streamlit_app.py)
 
 **ScoutLens** is an end-to-end machine learning project designed to uncover football player playstyles using 2024/2025 player performance data.
