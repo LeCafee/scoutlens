@@ -1,0 +1,83 @@
+# -------------------------
+# Python
+# -------------------------
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+
+# -------------------------
+# Jupyter
+# -------------------------
+
+.ipynb_checkpoints/
+
+
+# -------------------------
+# Environment variables
+# -------------------------
+
+.env
+.env.*
+
+
+# -------------------------
+# Streamlit
+# -------------------------
+
+.streamlit/secrets.toml
+
+
+# -------------------------
+# Data
+# -------------------------
+
+# Raw datasets
+data/raw/
+
+# Large processed datasets
+data/processed/
+
+*.csv
+*.parquet
+
+
+# -------------------------
+# Models
+# -------------------------
+
+# Ignore trained model artifacts
+models/*.joblib
+models/*.pkl
+
+
+# -------------------------
+# IDE / OS
+# -------------------------
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+
+
+# -------------------------
+# Logs
+# -------------------------
+
+*.log
+
+
+# -------------------------
+# Temporary files
+# -------------------------
+
+*.tmp
+*.temp

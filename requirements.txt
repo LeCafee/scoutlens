@@ -1,0 +1,20 @@
+# Core data science
+numpy
+pandas
+scikit-learn
+
+
+
+# Experiment tracking
+mlflow
+
+# Streamlit
+streamlit
+
+# Utilities
+joblib
+
+# Notebooks during development
+ipykernel
+matplotlib
+seaborn
