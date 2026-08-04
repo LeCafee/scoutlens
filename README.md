@@ -16,19 +16,17 @@
   * **Gaussian Mixture Models (GMM)**: Computes soft assignment probability distributions across all playstyles to identify hybrid players.
 * **Interactive Streamlit Dashboard**: Provides a demo of the gmm and kmeans model.
 
----
 ## 🏷️ Playstyle Taxonomy
 
-Based on cluster centroid profiling, ScoutLens categorizes players into 5 primary playstyles:
+Based on cluster centroid profiling, ScoutLens categorizes players into **5 primary playstyles**:
 
 | Cluster | Playstyle Title | Primary Characteristics |
 | :---: | :--- | :--- |
-| **0** | **Ball-Winning Progressor** | High tackle volume, progressive passes, and box-to-box movement |
+| **0** | **Ball-Winning Progressor** | High tackle volume, progressive passing, and box-to-box movement |
 | **1** | **Defensive Stopper** | Heavy clearance and interception counts with limited progressive actions |
-| **2** | **Penalty-Box Forward** | High shot frequency, penalty area activity, and strong non-penalty xG output |
+| **2** | **Penalty-Box Forward** | High shot frequency, penalty-area activity, and strong non-penalty xG output |
 | **3** | **Creative Ball-Carrier** | High progressive carries, successful take-ons, and shot-creating actions |
-| **4** | **Attacking Fullback** | High crossing volume, wing progression, and overlapping movement |
----
+| **4** | **Attacking Fullback** | High crossing volume, high progressive distance, and moderate defensive contribution |
 
 ## 📂 Repository Structure
 
