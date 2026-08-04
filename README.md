@@ -14,22 +14,20 @@
 * **Dual Clustering Pipeline**:
   * **KMeans Hard Clustering**: Groups players into 5 distinct playstyle archetypes.
   * **Gaussian Mixture Models (GMM)**: Computes soft assignment probability distributions across all playstyles to identify hybrid players.
-* **Interactive Streamlit Dashboard**: Provides a demo of the gmm and kmean model.
+* **Interactive Streamlit Dashboard**: Provides a demo of the gmm and kmeans model.
 
 ---
-
 ## 🏷️ Playstyle Taxonomy
 
 Based on cluster centroid profiling, ScoutLens categorizes players into 5 primary playstyles:
 
 | Cluster | Playstyle Title | Primary Characteristics |
-| :---: | :--- | :--- | :--- |
-| **0** | **Ball-Winning Progressor** | High tackle volume, progressive passes, box-to-box movement 
-| **1** | **Defensive Stopper** | Heavy clearance/interception counts, low progressive action 
-| **2** | **Penalty-Box Forward** | High shot frequency, penalty area touches, non-penalty xG 
-| **3** | **Creative Ball-Carrier** | High progressive carries, take-ons, shot-creating actions 
-| **4** | **Attacking Fullback** | High cross volume, wing progression, overlapping movement
-
+| :---: | :--- | :--- |
+| **0** | **Ball-Winning Progressor** | High tackle volume, progressive passes, and box-to-box movement |
+| **1** | **Defensive Stopper** | Heavy clearance and interception counts with limited progressive actions |
+| **2** | **Penalty-Box Forward** | High shot frequency, penalty area activity, and strong non-penalty xG output |
+| **3** | **Creative Ball-Carrier** | High progressive carries, successful take-ons, and shot-creating actions |
+| **4** | **Attacking Fullback** | High crossing volume, wing progression, and overlapping movement |
 ---
 
 ## 📂 Repository Structure
@@ -64,7 +62,7 @@ scoutlens/
 Clone the repository and install requirements:
 
 ```bash
-git clone https://github.com/your-username/scoutlens.git
+git clone https://github.com/LeCafee/scoutlens.git
 cd scoutlens
 
 # Create virtual environment
