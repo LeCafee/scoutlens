@@ -1,20 +1,14 @@
-# Core data science
-numpy
-pandas
-scikit-learn
+# Exact versions used to generate the committed model artifacts
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+joblib==1.5.3
+plotly==6.5.2
+streamlit>=1.50,<2.0
 
-
-
-# Experiment tracking
-mlflow
-
-# Streamlit
-streamlit
-
-# Utilities
-joblib
-
-# Notebooks during development
-ipykernel
-matplotlib
-seaborn
+# Optional notebook, visualization, and test tooling
+ipykernel>=6.29,<8
+matplotlib>=3.9,<4
+seaborn>=0.13,<1
+pytest>=8,<10

@@ -1,14 +1,15 @@
+"""KMeans helpers."""
+
 from sklearn.cluster import KMeans
 
-def fit_kmeans(X, n_clusters):
+
+def fit_kmeans(X, n_clusters: int, random_state: int = 42):
     model = KMeans(
         n_clusters=n_clusters,
-        random_state=42,
-        n_init="auto"
+        random_state=random_state,
+        n_init="auto",
     )
-
     labels = model.fit_predict(X)
-
     return model, labels
 
 

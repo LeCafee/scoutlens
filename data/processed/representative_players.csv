@@ -1,0 +1,51 @@
+Player_ID,Player,Squad,Comp,Pos,Age,MP,Min,KMeans,Playstyle,Centroid_Distance,Representative_Rank
+Casemiro|Manchester Utd|eng Premier League,Casemiro,Manchester Utd,eng Premier League,MF,32.0,24,1494,0,Ball-Winning Progressor,1.1712030271523435,1
+Sandro Tonali|Newcastle Utd|eng Premier League,Sandro Tonali,Newcastle Utd,eng Premier League,MF,24.0,36,2630,0,Ball-Winning Progressor,1.2337084884531007,2
+Javier Muñoz|Las Palmas|es La Liga,Javier Muñoz,Las Palmas,es La Liga,"MF,DF",29.0,35,2588,0,Ball-Winning Progressor,1.4490166092481636,3
+Ainsley Maitland-Niles|Lyon|fr Ligue 1,Ainsley Maitland-Niles,Lyon,fr Ligue 1,DF,26.0,32,1985,0,Ball-Winning Progressor,1.5038486122649384,4
+Abdoulaye Touré|Le Havre|fr Ligue 1,Abdoulaye Touré,Le Havre,fr Ligue 1,MF,30.0,28,2324,0,Ball-Winning Progressor,1.587640800735509,5
+Pape Gueye|Villarreal|es La Liga,Pape Gueye,Villarreal,es La Liga,MF,25.0,34,2224,0,Ball-Winning Progressor,1.6753908835400788,6
+Rocco Reitz|Gladbach|de Bundesliga,Rocco Reitz,Gladbach,de Bundesliga,MF,22.0,27,1830,0,Ball-Winning Progressor,1.7390517869388928,7
+Youssouf Fofana|Milan|it Serie A,Youssouf Fofana,Milan,it Serie A,MF,25.0,35,2504,0,Ball-Winning Progressor,1.8006200924363647,8
+Hicham Boudaoui|Nice|fr Ligue 1,Hicham Boudaoui,Nice,fr Ligue 1,MF,24.0,29,2435,0,Ball-Winning Progressor,1.898348672310511,9
+Seydouba Cissé|Leganés|es La Liga,Seydouba Cissé,Leganés,es La Liga,MF,23.0,34,2435,0,Ball-Winning Progressor,1.9503028962021935,10
+Ko Itakura|Gladbach|de Bundesliga,Ko Itakura,Gladbach,de Bundesliga,DF,27.0,31,2790,1,Defensive Stopper,0.4869605233297208,1
+Armando Izzo|Monza|it Serie A,Armando Izzo,Monza,it Serie A,DF,32.0,30,2435,1,Defensive Stopper,0.9160819126092968,2
+Danilho Doekhi|Union Berlin|de Bundesliga,Danilho Doekhi,Union Berlin,de Bundesliga,DF,26.0,34,3060,1,Defensive Stopper,0.9501064533047485,3
+Tuta|Eint Frankfurt|de Bundesliga,Tuta,Eint Frankfurt,de Bundesliga,"DF,MF",25.0,30,2274,1,Defensive Stopper,0.9549189163166324,4
+Philipp Lienhart|Freiburg|de Bundesliga,Philipp Lienhart,Freiburg,de Bundesliga,DF,28.0,32,2770,1,Defensive Stopper,0.9567673222501423,5
+Yeray Álvarez|Athletic Club|es La Liga,Yeray Álvarez,Athletic Club,es La Liga,DF,29.0,21,1781,1,Defensive Stopper,1.007848121951637,6
+Wilfried Singo|Monaco|fr Ligue 1,Wilfried Singo,Monaco,fr Ligue 1,DF,23.0,27,2096,1,Defensive Stopper,1.0376582387373003,7
+Antonio Raillo|Mallorca|es La Liga,Antonio Raillo,Mallorca,es La Liga,DF,32.0,36,3207,1,Defensive Stopper,1.0620951076204679,8
+Chrislain Matsima|Augsburg|de Bundesliga,Chrislain Matsima,Augsburg,de Bundesliga,DF,22.0,30,2551,1,Defensive Stopper,1.222828463534363,9
+Adam Masina|Torino|it Serie A,Adam Masina,Torino,it Serie A,DF,30.0,28,1919,1,Defensive Stopper,1.2239402971627749,10
+Tijjani Noslin|Lazio|it Serie A,Tijjani Noslin,Lazio,it Serie A,"FW,MF",25.0,30,861,2,Penalty-Box Forward,0.7766803908852242,1
+Andrea Pinamonti|Genoa|it Serie A,Andrea Pinamonti,Genoa,it Serie A,FW,25.0,36,2850,2,Penalty-Box Forward,0.8131240981180081,2
+Gaëtan Laborde|Nice|fr Ligue 1,Gaëtan Laborde,Nice,fr Ligue 1,FW,30.0,28,1829,2,Penalty-Box Forward,0.9639370349936659,3
+Ado Onaiwu|Auxerre|fr Ligue 1,Ado Onaiwu,Auxerre,fr Ligue 1,"MF,FW",28.0,31,957,2,Penalty-Box Forward,1.08105263796278,4
+Joshua King|Toulouse|fr Ligue 1,Joshua King,Toulouse,fr Ligue 1,"FW,MF",32.0,28,1673,2,Penalty-Box Forward,1.1271694825321534,5
+Pablo Durán|Celta Vigo|es La Liga,Pablo Durán,Celta Vigo,es La Liga,"FW,MF",23.0,27,1394,2,Penalty-Box Forward,1.1804700745326575,6
+Amin Sarr|Hellas Verona|it Serie A,Amin Sarr,Hellas Verona,it Serie A,FW,23.0,32,1907,2,Penalty-Box Forward,1.2137887717566678,7
+Nathan Tella|Leverkusen|de Bundesliga,Nathan Tella,Leverkusen,de Bundesliga,"MF,FW",25.0,27,1359,2,Penalty-Box Forward,1.2328798264658147,8
+Joshua Zirkzee|Manchester Utd|eng Premier League,Joshua Zirkzee,Manchester Utd,eng Premier League,"FW,MF",23.0,32,1402,2,Penalty-Box Forward,1.4520001994190732,9
+Munir El Haddadi|Leganés|es La Liga,Munir El Haddadi,Leganés,es La Liga,"FW,MF",28.0,25,862,2,Penalty-Box Forward,1.4522097123310653,10
+Stephy Mavididi|Leicester City|eng Premier League,Stephy Mavididi,Leicester City,eng Premier League,FW,26.0,30,1615,3,Creative Ball-Carrier,1.1537836516971993,1
+Zuriko Davitashvili|Saint-Étienne|fr Ligue 1,Zuriko Davitashvili,Saint-Étienne,fr Ligue 1,"FW,MF",23.0,33,2778,3,Creative Ball-Carrier,1.5780320025624062,2
+Leandro Trossard|Arsenal|eng Premier League,Leandro Trossard,Arsenal,eng Premier League,FW,29.0,38,2546,3,Creative Ball-Carrier,1.622718819343759,3
+Justin Kluivert|Bournemouth|eng Premier League,Justin Kluivert,Bournemouth,eng Premier League,MF,25.0,34,2340,3,Creative Ball-Carrier,1.649562715251576,4
+Matìas Soulé|Roma|it Serie A,Matìas Soulé,Roma,it Serie A,"MF,DF",21.0,27,1781,3,Creative Ball-Carrier,1.9161850841053663,5
+Eliesse Ben Seghir|Monaco|fr Ligue 1,Eliesse Ben Seghir,Monaco,fr Ligue 1,"MF,FW",19.0,33,1750,3,Creative Ball-Carrier,1.944285343179101,6
+Rémy Cabella|Lille|fr Ligue 1,Rémy Cabella,Lille,fr Ligue 1,"FW,MF",34.0,23,1011,3,Creative Ball-Carrier,2.0481355843531097,7
+Eberechi Eze|Crystal Palace|eng Premier League,Eberechi Eze,Crystal Palace,eng Premier League,"MF,FW",26.0,34,2588,3,Creative Ball-Carrier,2.106877013163239,8
+Anthony Gordon|Newcastle Utd|eng Premier League,Anthony Gordon,Newcastle Utd,eng Premier League,"FW,MF",23.0,34,2434,3,Creative Ball-Carrier,2.112599585375791,9
+Son Heung-min|Tottenham|eng Premier League,Son Heung-min,Tottenham,eng Premier League,FW,32.0,30,2110,3,Creative Ball-Carrier,2.1307787157123848,10
+Aitor Ruibal|Betis|es La Liga,Aitor Ruibal,Betis,es La Liga,"DF,FW",28.0,29,1313,4,Attacking Fullback,0.46720222298147546,1
+Alexander Prass|Hoffenheim|de Bundesliga,Alexander Prass,Hoffenheim,de Bundesliga,DF,23.0,23,1566,4,Attacking Fullback,0.74411878086327,2
+Nahuel Molina|Atlético Madrid|es La Liga,Nahuel Molina,Atlético Madrid,es La Liga,DF,26.0,30,1590,4,Attacking Fullback,1.2376003123860408,3
+Jordan Zemura|Udinese|it Serie A,Jordan Zemura,Udinese,it Serie A,DF,24.0,23,1415,4,Attacking Fullback,1.262362828012595,4
+Emil Holm|Bologna|it Serie A,Emil Holm,Bologna,it Serie A,DF,24.0,21,1137,4,Attacking Fullback,1.3673466672630945,5
+András Schäfer|Union Berlin|de Bundesliga,András Schäfer,Union Berlin,de Bundesliga,MF,25.0,26,1534,4,Attacking Fullback,1.4078873031958612,6
+Javi Hernández|Leganés|es La Liga,Javi Hernández,Leganés,es La Liga,DF,26.0,31,2389,4,Attacking Fullback,1.4797162166874045,7
+Pavel Kadeřábek|Hoffenheim|de Bundesliga,Pavel Kadeřábek,Hoffenheim,de Bundesliga,DF,32.0,24,1576,4,Attacking Fullback,1.4884584867776924,8
+Paul Joly|Auxerre|fr Ligue 1,Paul Joly,Auxerre,fr Ligue 1,DF,24.0,26,1009,4,Attacking Fullback,1.5019197441514778,9
+Romain Perraud|Betis|es La Liga,Romain Perraud,Betis,es La Liga,DF,26.0,28,2002,4,Attacking Fullback,1.5195002138425557,10

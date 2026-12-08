@@ -1,72 +1,28 @@
-# -------------------------
-# Python
-# -------------------------
-
+# Python cache and bytecode
 __pycache__/
 *.py[cod]
 *$py.class
 
 # Virtual environments
+.venv/
 venv/
 env/
-.venv/
 
-
-# -------------------------
 # Jupyter
-# -------------------------
-
 .ipynb_checkpoints/
 
-
-# -------------------------
-# Environment variables
-# -------------------------
-
+# Environment and secrets
 .env
 .env.*
-
-
-# -------------------------
-# Streamlit
-# -------------------------
-
 .streamlit/secrets.toml
 
-
-
-
-
-# -------------------------
-# Models
-# -------------------------
-
-# Ignore trained model artifacts
-models/*.joblib
-models/*.pkl
-
-
-# -------------------------
-# IDE / OS
-# -------------------------
-
+# IDE / operating system
 .vscode/
 .idea/
-
 .DS_Store
 Thumbs.db
 
-
-# -------------------------
-# Logs
-# -------------------------
-
+# Logs and temporary files
 *.log
-
-
-# -------------------------
-# Temporary files
-# -------------------------
-
 *.tmp
 *.temp
